@@ -2,7 +2,7 @@
 
 manifest_file_version: 1.0.0
 project: avr128db48-i2c-proximity-sensor-polled-dvrt
-creation_date: 2025-10-23T15:33:31.205+02:00[Europe/Berlin]
+creation_date: 2025-10-23T16:48:35.495+02:00[Europe/Berlin]
 operating_system: Windows 11
 mcc_mode: IDE
 mcc_mode_version: v6.25

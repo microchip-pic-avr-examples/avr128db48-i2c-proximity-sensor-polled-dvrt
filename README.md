@@ -52,7 +52,7 @@ Example Components integrate learning material directly into the MCC. This allow
 
 - [MPLAB® Code Configurator](https://www.microchip.com/en-us/tools-resources/configure/mplab-code-configurator) (MCC) Plug-in Version v5.6.2 or newer (*Tools>Plugins>Installed*, search: "MCC")
 - [MPLAB® Data Visualizer](https://www.microchip.com/en-us/tools-resources/debug/mplab-data-visualizer) Plug-in Version v1.4.1926 or newer (*Tools>Plugins>Installed*, search: "Data Visualizer")
-- MCC Melody I2C_Host Example Component for the Curiosity Nano Explorer 1.0.0 or newer
+- MCC Melody I2C_Host Example Component for the Curiosity Nano Explorer v1.0.0 or newer
 - MCC Core v5.8.2 or newer 
 - Single Page Application (SPA) Host v1.0.0 or newer
 - MCC Melody Core v2.9.1 or newer
