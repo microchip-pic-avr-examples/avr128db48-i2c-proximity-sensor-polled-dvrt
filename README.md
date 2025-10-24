@@ -8,11 +8,11 @@
    </picture>
 </a>
 
-# Update the title for avr128db48-i2c-proximity-sensor-polled-dvrt here
+# AVR128DB48 I2C_Host Example Component for CNano Explorer: I<sup>2</sup>C Proximity Sensor (Polled, DVRT)
 
 The [I<sup>2</sup>C Proximity Sensor example](https://onlinedocs.microchip.com/v2/keyword-lookup?keyword=I2C.HOST.EX.RUNNING.I2C.HOST.PROXIMITY.SENSOR&version=latest&redirect=true "I2C Proximity Sensor example"
 ), of the [MCC Melody I<sup>2</sup>C Example Component (for the Curiosity Nano Explorer)](https://onlinedocs.microchip.com/v2/keyword-lookup?keyword=I2C.HOST.EXAMPLE.COMPONENT&version=latest&redirect=true "MCC Melody I<sup>2</sup>C Example Component for the Curiosity Nano Explorer"
-), is used here in the Polled implementation, with the DV Run Time visualization. 
+), is used here in the Polled implementation with the DV Run Time visualization. 
 
 ![alt text](images/avr128db48-i2c-proximity-sensor-polled-dvrt_intro.png)
 
