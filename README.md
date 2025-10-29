@@ -28,9 +28,9 @@ The below image of the MPLAB Data Visualizer shows the application running, wher
 
 The following outlines the complete MPLAB Code Configuration (MCC) Melody configuration, including all the selected tasks implemented in this example.
 
-![alt text](images\avr128db48-i2c-proximity-sensor-polled-dvrt_configuration.png)
+![alt text](images/avr128db48-i2c-proximity-sensor-polled-dvrt_configuration.png)
 
-![alt text](images\avr128db48-i2c-proximity-sensor-polled-dvrt_configuration_pins.png)
+![alt text](images/avr128db48-i2c-proximity-sensor-polled-dvrt_configuration_pins.png)
 
 
 ## MCC Melody Example Components
